@@ -1,0 +1,44 @@
+# API 金鑰檔（find_stock.py 這類選配工具用 — 絕不 commit）
+.env
+**/.env
+
+# Python 環境（每台機器由 setup.sh 重建 — 絕不 commit）
+tools/freecut/.venv/
+**/__pycache__/
+*.pyc
+
+# Windows 逐字稿獨立版 exe（~4GB，使用者自己下載，絕不 commit）
+tools/whisper-xxl/
+tools/freecut/whisper-xxl/
+
+# Node
+node_modules/
+
+# 學員自己的影片專案跟中間檔（不屬於工具包）
+我的影片/*/
+**/工作檔/
+
+# 學員丟進素材庫的實際檔案（保留資料夾結構跟說明，不收檔案）
+素材庫/背景音樂/*
+素材庫/音效/*
+素材庫/b-roll/*
+素材庫/圖片/*
+!素材庫/**/.gitkeep
+!素材庫/**/讀我-*.md
+
+# 學員給的豪華特效包（Jake 自用，不進學員 zip 版，2026-10-26）
+tools/豪華特效/
+
+# 學員的錯誤回報（本機產生，傳給 Jake，不收進 repo）
+錯誤回報/*
+!錯誤回報/.gitkeep
+
+# 學員個人偏好檔（setup.sh 從 tools/我的剪輯偏好.範本.md 複製，本機自己維護，更新才不會被蓋掉）
+我的剪輯偏好.md
+風格檔.json
+
+# setup 每次跑完產生的完成說明（每台機器內容不同，本機產物，不收進 repo）
+安裝完成說明.md
+
+# OS
+.DS_Store
